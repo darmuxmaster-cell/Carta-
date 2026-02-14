@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Felíz Día del Amor y la Amistad</title>
+
+<style>
+body{
+    margin:0;
+    padding:0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to top,#ff9a9e,#fecfef);
+    overflow-x:hidden;
+}
+
+.header{
+    text-align:center;
+    padding:40px 20px;
+    color:white;
+    font-size:28px;
+    font-weight:bold;
+    text-shadow:2px 2px 10px rgba(0,0,0,0.3);
+}
+
+.card{
+    background:white;
+    width:90%;
+    max-width:500px;
+    margin:20px auto 60px auto;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.2);
+    animation:fadeIn 1.5s ease;
+}
+
+.card p{
+    line-height:1.6;
+    color:#444;
+}
+
+.nombre{
+    font-weight:bold;
+    font-size:1.3em;
+    color:#e91e63;
+    letter-spacing:1px;
+}
+
+.rosa{
+    position:fixed;
+    bottom:-40px;
+    font-size:26px;
+    animation:subir 7s linear infinite;
+    z-index:0;
+}
+
+@keyframes subir{
+    from{
+        transform:translateY(0);
+        opacity:1;
+    }
+    to{
+        transform:translateY(-110vh);
+        opacity:0;
+    }
+}
+
+@keyframes fadeIn{
+    from{opacity:0; transform:translateY(20px);}
+    to{opacity:1; transform:translateY(0);}
+}
+</style>
+</head>
+
+<body>
+
+<div class="header">
+¡FELÍZ DÍA DEL<br>AMOR Y LA AMISTAD! 🌹
+</div>
+
+<div class="card">
+
+<p><strong>Querida Stefany,</strong></p>
+
+<p>
+Hoy quería aprovechar este día especial para decirte algo que llevo tiempo sintiendo.
+A veces no hacen falta grandes momentos para que alguien se vuelva importante… basta con pequeñas cosas:
+una conversación, una risa compartida, una mirada que dice más de lo que las palabras se atreven.
+</p>
+
+<p>
+Desde que te conocí, hay algo diferente.
+No sé si es tu manera de ser, tu energía, o esa forma tan tuya de hacer que todo se sienta más ligero… pero me encanta.
+</p>
+
+<p>
+Admiro tu forma de pensar, tu sonrisa y esa esencia tan especial que tienes.
+Contigo, hasta los días normales parecen tener un brillo distinto.
+</p>
+
+<p>
+No sé qué caminos nos esperan, pero sí sé que me gustaría seguir conociéndote,
+descubrir más de ti y compartir más momentos.
+</p>
+
+<p>
+<strong>Felíz Día del Amor y la Amistad, Stefany 🌹</strong>
+</p>
+
+<p>
+Con cariño y una sonrisa,<br>
+<span class="nombre">ENRIQUE ALEGRIA</span>
+</p>
+
+</div>
+
+<script>
+function crearRosa(){
+    const rosa = document.createElement("div");
+    rosa.classList.add("rosa");
+    rosa.innerHTML="🌹";
+    rosa.style.left=Math.random()*100+"vw";
+    rosa.style.animationDuration=(Math.random()*3+4)+"s";
+    document.body.appendChild(rosa);
+
+    setTimeout(()=>{
+        rosa.remove();
+    },7000);
+}
+
+setInterval(crearRosa,500);
+</script>
+
+</body>
+</html>
